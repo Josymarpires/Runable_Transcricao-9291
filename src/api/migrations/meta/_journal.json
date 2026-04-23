@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1776688129203,
+      "tag": "0000_wide_proteus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1776717640115,
+      "tag": "0001_tricky_sheva_callister",
+      "breakpoints": true
+    }
+  ]
+}

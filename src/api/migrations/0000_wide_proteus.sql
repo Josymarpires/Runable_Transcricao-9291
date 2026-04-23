@@ -1,0 +1,22 @@
+CREATE TABLE `transcriptions` (
+	`id` text PRIMARY KEY NOT NULL,
+	`file_name` text NOT NULL,
+	`file_size` integer NOT NULL,
+	`duration` real,
+	`status` text DEFAULT 'pending' NOT NULL,
+	`progress` integer DEFAULT 0,
+	`progress_step` text DEFAULT '',
+	`detected_language` text,
+	`detected_language_code` text,
+	`transcription_raw` text,
+	`transcription_with_speakers` text,
+	`segments` text,
+	`summary_short` text,
+	`summary_detailed` text,
+	`topics` text,
+	`keywords` text,
+	`speaker_count` integer,
+	`error_message` text,
+	`created_at` integer,
+	`updated_at` integer
+);
